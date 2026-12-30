@@ -1,5 +1,8 @@
 # ByTIC Bouncer
 
+> **Deprecated.** This package was never released, and its classes cannot be autoloaded. Use the permission checks
+> of [bytic/auth](https://github.com/bytic/auth#permissions) instead: roles and Symfony voters.
+
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/bytic/bouncer.svg?style=flat-square)](https://packagist.org/packages/bytic/bouncer)
 [![Latest Stable Version](https://poser.pugx.org/bytic/bouncer/v/stable)](https://packagist.org/packages/bytic/bouncer)
 [![Latest Unstable Version](https://poser.pugx.org/bytic/bouncer/v/unstable)](https://packagist.org/packages/bytic/bouncer)

@@ -1,6 +1,7 @@
 {
   "name": "bytic/bouncer",
   "type": "library",
+  "abandoned": "bytic/auth",
   "description": "Library for ACL used by Nip Framework",
   "homepage": "https://github.com/ByTIC/Bouncer",
   "license": "MIT",
